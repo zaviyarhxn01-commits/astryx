@@ -1,2 +1,6 @@
 # Generated from renderComputerAgentText; must match the renderer byte-for-byte.
 plugins/astryx/skills/astryx/SKILL.md
+
+# Vendored third-party agent skill, kept byte-for-byte as published.
+.agents/skills/hallmark/
+.claude/skills/hallmark/

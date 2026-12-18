@@ -225,6 +225,8 @@ export default defineConfig(
     ignores: [
       // dist/** and node_modules/** come from the .gitignore imports above.
       '.claude/**',
+      // Vendored third-party agent skill, kept byte-for-byte as published.
+      '.agents/skills/hallmark/**',
       '**/internal/eslint-plugin-astryx/**',
       '.github/scripts/**',
       'scripts/**',
