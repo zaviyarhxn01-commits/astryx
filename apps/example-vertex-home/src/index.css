@@ -1,0 +1,7 @@
+/* Placeholder so Vite emits a CSS asset for StyleX aggregation. */
+:root {
+  --stylex-injection: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
