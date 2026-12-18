@@ -225,6 +225,9 @@ export default defineConfig(
     ignores: [
       // dist/** and node_modules/** come from the .gitignore imports above.
       '.claude/**',
+      // Vendored third-party agent skills, kept byte-for-byte as published.
+      '.agents/skills/hairline-create/**',
+      '.agents/skills/hairline-adopt/**',
       '**/internal/eslint-plugin-astryx/**',
       '.github/scripts/**',
       'scripts/**',
