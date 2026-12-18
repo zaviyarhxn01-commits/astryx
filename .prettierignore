@@ -1,2 +1,8 @@
 # Generated from renderComputerAgentText; must match the renderer byte-for-byte.
 plugins/astryx/skills/astryx/SKILL.md
+
+# Vendored 21st.dev agent skills, kept byte-for-byte as published.
+.agents/skills/21st-ui-build/
+.agents/skills/21st-ui-review/
+.claude/skills/21st-ui-build/
+.claude/skills/21st-ui-review/
