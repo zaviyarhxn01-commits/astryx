@@ -1,0 +1,3 @@
+[mcp_servers.astryx]
+command = "npx"
+args = ["@astryxdesign/cli", "mcp"]
